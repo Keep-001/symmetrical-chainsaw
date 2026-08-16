@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>刘锦弘 - 个人简历</title>
+<meta name="description" content="刘锦弘 - 电气工程及其自动化专业本科在读，目标方向：电气工程 / 自动化 / 人工智能">
+<style>
+/* ========== CSS Variables ========== */
+:root {
+  --primary: #1e40af;
+  --primary-light: #3b82f6;
+  --primary-dark: #1e3a8a;
+  --secondary: #0d9488;
+  --secondary-light: #14b8a6;
+  --accent: #f59e0b;
+  --accent-light: #fbbf24;
+  --bg: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(41, 130, 190, 0.06);
+  --shadow-lg: 0 10px 25px rgba(0,0,0,0.08), 0 4px 10px rgba(0,0,0,0.05);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --transition: 200ms ease;
+  --nav-height: 64px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --gradient-hero: linear-gradient(135deg, #1e40af 0%, #0d9488 100%);
+  --gradient-card: linear-gradient(135deg, rgba(30,64,175,0.05) 0%, rgba(13,148,136,0.05) 100%);
+}
+
+[data-theme="dark"] {
+  --primary: #60a5fa;
+  --primary-light: #93c5fd;
+  --primary-dark: #3b82f6;
+  --secondary: #2dd4bf;
+  --secondary-light: #5eead4;
+  --accent: #fbbf24;
+  --accent-light: #fcd34d;
+  --bg: #0f172a;
+  --bg-card: #1e293b;
+  --bg-elevated: #334155;
+  --text: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --border: #334155;
+  --shadow: 0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-lg: 0 10px 25px rgba(0,0,0,0.3), 0 4px 10px rgba(0,0,0,0.2);
+  --gradient-hero: linear-gradient(135deg, #1e3a5f 0%, #0d5f5a 100%);
+  --gradient-card: linear-gradient(135deg, rgba(96,165,250,0.08) 0%, rgba(45,212,191,0.08) 100%);
+}
+
+/* ========== Reset & Base ========== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--transition), color var(--transition);
+  padding-top: var(--nav-height);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+a { color: var(--primary); text-decoration: none; transition: color var(--transition); }
+a:hover { color: var(--primary-light); }
+img { max-width: 100%; display: block; height: auto; }
+ul { list-style: none; }
+button { cursor: pointer; font-family: inherit; border: none; background: none; }
+
+/* ========== Accessibility ========== */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+
+/* ========== Scrollbar ========== */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-secondary); }
+
+/* ========== Navigation ========== */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  height: var(--nav-height);
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: background var(--transition), border-color var(--transition);
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.85);
+}
+[data-theme="dark"] .nav {
+  background: rgba(30,41,59,0.85);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 100%;
+}
+.nav-name { font-size: 18px; font-weight: 700; color: var(--text); letter-spacing: 0.5px; }
+.nav-name span { color: var(--primary); }
+.nav-links { display: flex; align-items: center; gap: 4px; }
+.nav-links a {
+  padding: 6px 14px; font-size: 14px; color: var(--text-secondary);
+  border-radius: var(--radius-sm); transition: all var(--transition);
+  white-space: nowrap;
+}
+.nav-links a:hover, .nav-links a:focus { color: var(--primary); background: var(--bg-elevated); }
+.nav-actions { display: flex; align-items: center; gap: 6px; }
+.nav-btn {
+  width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; color: var(--text-secondary); transition: all var(--transition);
+  font-size: 18px;
+}
+.nav-btn:hover { background: var(--bg-elevated); color: var(--text); }
+
+/* ========== Container ========== */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 60px 0; }
+.section:not(:first-of-type) { content-visibility: auto; contain-intrinsic-size: 540px; }
+.section-title {
+  font-size: 24px; font-weight: 700; margin-bottom: 32px;
+  display: flex; align-items: center; gap: 12px;
+  color: var(--text);
+}
+.section-title::after {
+  content: ''; flex: 1; height: 1px; background: var(--border);
+}
+.section-title-icon { color: var(--primary); font-size: 22px; }
+
+/* ========== Hero ========== */
+.hero {
+  padding: 70px 0 54px;
+  background: var(--gradient-hero);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 800px; margin: 0 auto; padding: 0 24px;
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; align-items: center;
+}
+.hero-name-row {
+  position: relative;
+  display: flex; justify-content: center; align-items: center;
+  width: 100%; margin-bottom: 8px;
+  min-height: 96px;
+}
+.hero-avatar {
+  position: absolute;
+  left: calc(50% + 380px);
+  top: 50%; transform: translateY(-50%);
+  width: 150px; height: 150px; border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.35);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  transition: all var(--transition);
+  content-visibility: auto;
+}
+.hero-avatar:hover { transform: translateY(-50%) scale(1.05); border-color: rgba(255,255,255,0.6); }
+.hero-name {
+  font-size: 60px; font-weight: 800; margin-bottom: 0;
+  letter-spacing: 8px;
+  font-family: 'SimSun', 'STSong', 'Songti SC', 'Noto Serif SC', serif;
+  background: linear-gradient(135deg, #fff 50%, rgba(255,255,255,0.65));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+.hero-title {
+  font-size: 17px; opacity: 0.92; margin-bottom: 18px;
+  font-weight: 400; letter-spacing: 3px;
+}
+.hero-desc {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  margin-bottom: 20px; max-width: 640px;
+}
+.hero-desc-badge {
+  padding: 5px 16px; border-radius: 20px; font-size: 13px;
+  background: rgba(255,255,255,0.12); color: #fff;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: all var(--transition);
+}
+.hero-desc-badge:hover { background: rgba(255,255,255,0.22); transform: translateY(-1px); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.hero-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 24px; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 500; transition: all var(--transition);
+}
+.hero-btn-primary { background: #fff; color: var(--primary); }
+.hero-btn-primary:hover { background: #f1f5f9; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.hero-btn-secondary { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+.hero-btn-secondary:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+.hero-contact {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 24px;
+  margin-top: 18px; font-size: 15px; opacity: 0.9;
+}
+.hero-contact-item { display: flex; align-items: center; gap: 6px; }
+
+/* ========== Highlights - Sea Theme ========== */
+.highlights-sea-wrap {
+  position: relative;
+  background: linear-gradient(170deg, #5B9BD5 0%, #3A7CC2 25%, #1E5FA0 50%, #1A4F8A 75%, #0D3B6E 100%);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 32px;
+  box-shadow: var(--shadow-lg);
+}
+
+/* --- Clouds --- */
+.highlights-sea-wrap::before {
+  content: '';
+  position: absolute; top: 24px; left: 8%;
+  width: 140px; height: 44px;
+  background: radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.35) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(6px);
+  animation: cloudDrift 12s ease-in-out infinite alternate;
+}
+.highlights-sea-wrap::after {
+  content: '';
+  position: absolute; top: 42px; right: 12%;
+  width: 100px; height: 32px;
+  background: radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(5px);
+  animation: cloudDrift 15s ease-in-out infinite alternate-reverse;
+}
+@keyframes cloudDrift {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(20px); }
+}
+.highlights-sea-wrap::before, .highlights-sea-wrap::after { will-change: transform; }
+
+/* --- Waves --- */
+.wave-container {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 90px; overflow: hidden;
+  pointer-events: none;
+}
+.wave {
+  position: absolute; bottom: 0; left: -50%;
+  width: 200%; height: 100%;
+  border-radius: 45% 55% 0 0;
+}
+.wave-1 {
+  background: rgba(255,255,255,0.08);
+  animation: waveMove 5s ease-in-out infinite alternate;
+}
+.wave-2 {
+  background: rgba(255,255,255,0.12);
+  border-radius: 55% 45% 0 0;
+  animation: waveMove 7s ease-in-out infinite alternate-reverse;
+  bottom: -10px;
+}
+.wave-3 {
+  background: rgba(255,255,255,0.06);
+  border-radius: 50% 50% 0 0;
+  animation: waveMove 4s ease-in-out infinite alternate;
+  bottom: -20px;
+}
+@keyframes waveMove {
+  0% { transform: translateX(0) scaleY(1); }
+  100% { transform: translateX(-10%) scaleY(0.85); }
+}
+.wave { will-change: transform; }
+
+/* --- Sun reflection --- */
+.sun-glint {
+  position: absolute; top: 30px; right: 30px;
+  width: 60px; height: 60px;
+  background: radial-gradient(circle, rgba(255,220,100,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sunPulse 4s ease-in-out infinite alternate;
+}
+@keyframes sunPulse {
+  0% { opacity: 0.5; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.1); }
+}
+
+/* --- Boat --- */
+.boat-container {
+  position: absolute;
+  bottom: 80px;
+  z-index: 2;
+  transition: left 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+  animation: boatBob 2.5s ease-in-out infinite alternate;
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,0.25));
+  pointer-events: none;
+}
+@keyframes boatBob {
+  0% { transform: translateY(0) rotate(-0.8deg); }
+  100% { transform: translateY(-8px) rotate(0.8deg); }
+}
+.boat-svg { display: block; }
+
+/* --- Glass card --- */
+.highlight-glass {
+  position: relative; z-index: 3;
+  background: rgba(255,255,255,0.10);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.20);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px 28px;
+  text-align: center;
+  max-width: 440px; width: 100%;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+  transition: all var(--transition);
+}
+.highlight-glass .highlight-num {
+  font-size: 52px; font-weight: 800;
+  color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,0.15);
+  margin-bottom: 4px; min-height: 60px;
+  background: none; -webkit-text-fill-color: #fff;
+}
+.highlight-glass .highlight-label {
+  font-size: 18px; font-weight: 600;
+  color: rgba(255,255,255,0.95);
+  margin-bottom: 10px;
+}
+.highlight-glass .highlight-detail {
+  font-size: 14px; color: rgba(255,255,255,0.78);
+  line-height: 1.7; max-width: 380px; margin: 0 auto;
+}
+.highlight-dots {
+  position: relative; z-index: 3;
+  display: flex; justify-content: center; gap: 10px;
+  margin-top: 20px;
+}
+.highlight-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: rgba(255,255,255,0.30);
+  cursor: pointer; transition: all var(--transition);
+  border: none;
+}
+.highlight-dot.active {
+  background: #fff;
+  transform: scale(1.35);
+  box-shadow: 0 0 12px rgba(255,255,255,0.5);
+}
+.highlight-dot:hover {
+  background: rgba(255,255,255,0.6);
+  transform: scale(1.2);
+}
+.highlight-hint {
+  position: relative; z-index: 3;
+  margin-top: 14px; font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  text-align: center;
+}
+
+/* ========== Tabs ========== */
+.tabs { margin-bottom: 0; }
+.tab-list {
+  display: flex; gap: 0; border-bottom: 2px solid var(--border);
+  margin-bottom: 24px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.tab-btn {
+  padding: 10px 20px; font-size: 14px; font-weight: 500;
+  color: var(--text-secondary); border: none; background: none;
+  border-bottom: 2px solid transparent; margin-bottom: -2px;
+  transition: all var(--transition); white-space: nowrap;
+  cursor: pointer;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn[aria-selected="true"] {
+  color: var(--primary); border-bottom-color: var(--primary);
+}
+.tab-panel {
+  display: none; animation: fadeIn 300ms ease;
+}
+.tab-panel[aria-hidden="false"] { display: block; }
+
+/* ========== Experience Cards ========== */
+.exp-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px; margin-bottom: 16px;
+  box-shadow: var(--shadow); transition: all var(--transition);
+  border-left: 3px solid var(--primary);
+  contain: layout style;
+}
+.exp-card:hover { box-shadow: var(--shadow-lg); }
+.exp-card:first-of-type { border-left-color: var(--primary); }
+.exp-card:last-of-type { border-left-color: var(--secondary); }
+.exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.exp-title { font-size: 17px; font-weight: 600; color: var(--text); }
+.exp-role { font-size: 14px; color: var(--primary); font-weight: 500; }
+.exp-meta { font-size: 13px; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 12px; }
+.exp-list { margin-top: 12px; }
+.exp-list li {
+  position: relative; padding-left: 20px; margin-bottom: 6px;
+  font-size: 14px; color: var(--text-secondary); line-height: 1.6;
+}
+.exp-list li::before {
+  content: ''; position: absolute; left: 0; top: 9px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--primary);
+  opacity: 0.6;
+}
+
+/* ========== Project Cards ========== */
+.project-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px;
+  box-shadow: var(--shadow); transition: all var(--transition);
+  display: flex; flex-direction: column;
+  contain: layout style;
+}
+.project-card:hover {
+  transform: translateY(-4px); box-shadow: var(--shadow-lg);
+}
+.project-name { font-size: 17px; font-weight: 600; margin-bottom: 4px; color: var(--text); }
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.project-tag {
+  padding: 3px 12px; border-radius: 12px; font-size: 12px;
+  background: var(--bg-elevated); color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+}
+.project-tag:nth-child(3n+1) { border-color: rgba(30,64,175,0.2); }
+.project-tag:nth-child(3n+2) { border-color: rgba(13,148,136,0.2); }
+.project-tag:nth-child(3n+3) { border-color: rgba(245,158,11,0.2); }
+.project-tag:hover { border-color: var(--primary); color: var(--primary); }
+.project-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.7; flex: 1; }
+.project-result {
+  margin-top: 12px; padding: 10px 14px; border-radius: var(--radius-sm);
+  background: var(--gradient-card); font-size: 13px; color: var(--text-secondary);
+  border-left: 3px solid var(--secondary);
+}
+
+/* ========== Skills ========== */
+.skills-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.skill-group {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 20px;
+  box-shadow: var(--shadow); transition: all var(--transition);
+}
+.skill-group:hover {
+  box-shadow: var(--shadow-lg); border-color: var(--primary-light);
+  transform: translateY(-2px);
+}
+.skill-group-title {
+  font-size: 15px; font-weight: 600; margin-bottom: 14px;
+  color: var(--text); display: flex; align-items: center; gap: 8px;
+  padding-bottom: 10px; border-bottom: 2px solid var(--border);
+}
+.skill-items {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.skill-badge {
+  padding: 5px 14px; border-radius: 16px; font-size: 13px;
+  background: var(--bg-elevated); color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+  line-height: 1.5;
+}
+.skill-badge:nth-child(4n+1) { border-color: rgba(30,64,175,0.15); }
+.skill-badge:nth-child(4n+2) { border-color: rgba(13,148,136,0.15); }
+.skill-badge:nth-child(4n+3) { border-color: rgba(245,158,11,0.15); }
+.skill-badge:nth-child(4n+4) { border-color: rgba(124,58,237,0.15); }
+.skill-badge:hover {
+  border-color: var(--primary); color: var(--primary);
+  background: var(--gradient-card);
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(30,64,175,0.12);
+}
+
+/* ========== Education ========== */
+.edu-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px;
+  box-shadow: var(--shadow);
+}
+.edu-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.edu-school { font-size: 18px; font-weight: 600; color: var(--text); }
+.edu-major { font-size: 14px; color: var(--primary); font-weight: 500; }
+.edu-time { font-size: 13px; color: var(--text-muted); }
+.edu-detail { font-size: 14px; color: var(--text-secondary); line-height: 1.8; }
+.edu-detail span { display: inline-block; margin-right: 16px; }
+
+/* ========== Awards ========== */
+.award-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px; margin-top: 20px;
+}
+.award-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px; border-radius: var(--radius-sm);
+  background: var(--bg-card); border: 1px solid var(--border);
+  font-size: 14px; color: var(--text-secondary);
+  transition: all var(--transition);
+  border-left: 3px solid var(--accent);
+}
+.award-item:nth-child(2n) { border-left-color: var(--secondary); }
+.award-item:nth-child(3n) { border-left-color: var(--primary-light); }
+.award-item:hover { border-color: var(--primary); background: var(--gradient-card); transform: translateX(3px); }
+.award-icon { color: var(--accent); font-size: 16px; flex-shrink: 0; }
+
+/* ========== Footer ========== */
+.footer {
+  padding: 32px 0; text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted); font-size: 13px;
+}
+.footer a { color: var(--text-muted); }
+.footer a:hover { color: var(--primary); }
+
+/* ========== Back to Top ========== */
+.back-top {
+  position: fixed; bottom: 32px; right: 32px; z-index: 999;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; box-shadow: var(--shadow-lg);
+  opacity: 0; transform: translateY(20px); pointer-events: none;
+  transition: all var(--transition);
+}
+.back-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.back-top:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); background: var(--primary-dark); }
+
+/* ========== Toast ========== */
+.toast {
+  position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%) translateY(20px);
+  z-index: 2000; padding: 10px 24px; border-radius: var(--radius-sm);
+  background: var(--text); color: var(--bg); font-size: 14px;
+  opacity: 0; transition: all 300ms ease; pointer-events: none;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ========== Print Styles ========== */
+@media print {
+  body { padding-top: 0; background: #fff !important; color: #000 !important; }
+  .nav, .back-top, .hero-actions, .nav-btn { display: none !important; }
+  .hero { background: #1e40af !important; padding: 32px 0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hero-desc-badge { background: rgba(0,0,0,0.1) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hero-avatar { border: 2px solid #ccc !important; box-shadow: none !important; }
+  .section { padding: 24px 0 !important; break-inside: avoid; }
+  .exp-card, .project-card, .edu-card, .highlight-glass, .award-item, .skill-group, .hobby-item { break-inside: avoid; box-shadow: none !important; border: 1px solid #ddd !important; }
+  .highlight-num { background: none !important; -webkit-text-fill-color: #1e40af !important; color: #1e40af !important; }
+  .highlight-dots, .highlight-hint, .boat-container, .wave-container, .sun-glint, .highlights-sea-wrap::before, .highlights-sea-wrap::after { display: none !important; }
+  .highlights-sea-wrap { background: #f0f4f8 !important; min-height: auto !important; padding: 24px !important; }
+  .highlight-glass { background: #fff !important; backdrop-filter: none !important; }
+  .highlight-glass .highlight-num { -webkit-text-fill-color: #1e40af !important; color: #1e40af !important; }
+  .highlight-glass .highlight-label, .highlight-glass .highlight-detail { color: #333 !important; }
+  .skill-badge { border: 1px solid #ccc !important; }
+  .skill-group { border: 1px solid #ddd !important; }
+  .tab-list { border-bottom-color: #ccc !important; }
+  .tab-btn[aria-selected="true"] { border-bottom-color: #1e40af !important; color: #1e40af !important; }
+  .project-card:hover, .exp-card:hover { transform: none !important; }
+  .container { padding: 0 16px !important; }
+  .hero-inner { padding: 0 16px !important; }
+  .project-result { border-left-color: #0d9488 !important; }
+  .cert-item { break-inside: avoid; box-shadow: none !important; border: 1px solid #ddd !important; }
+  .cert-item:hover { transform: none !important; }
+  .cert-item:hover img { transform: none !important; }
+  .lightbox { display: none !important; }
+  .hero-avatar { border-color: rgba(0,0,0,0.2) !important; }
+  @page { margin: 1.5cm; }
+}
+
+/* ========== Animations ========== */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+.fade-in { animation: fadeIn 400ms ease forwards; }
+.fade-in-up { animation: fadeInUp 500ms ease forwards; }
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .hero-name { font-size: 40px; letter-spacing: 5px; }
+  .hero-avatar { width: 100px; height: 100px; left: calc(50% + 260px); }
+  .hero-name-row { min-height: 72px; }
+  .hero-title { font-size: 15px; letter-spacing: 2px; }
+  .hero { padding: 48px 0 36px; }
+  .hero-contact { gap: 16px; font-size: 14px; }
+  .section { padding: 40px 0; }
+  .section-title { font-size: 20px; margin-bottom: 24px; }
+  .nav-links { display: none; }
+  .nav-mobile-toggle { display: flex !important; }
+  .project-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .award-grid { grid-template-columns: 1fr; }
+  .back-top { bottom: 20px; right: 20px; width: 40px; height: 40px; }
+  .highlights-sea-wrap { min-height: 320px; padding: 32px 20px; }
+  .highlight-glass { padding: 28px 20px 24px; }
+  .highlight-glass .highlight-num { font-size: 40px; min-height: 48px; }
+  .highlight-glass .highlight-label { font-size: 16px; }
+  .boat-container { bottom: 70px; }
+  .boat-svg { width: 130px; height: 65px; }
+  .hero-inner { flex-direction: column; text-align: center; }
+  .hero-avatar { width: 120px; height: 120px; }
+  .cert-gallery { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 480px) {
+  .hero-name { font-size: 34px; letter-spacing: 4px; }
+  .hero-name-row { min-height: auto; flex-direction: column; gap: 12px; }
+  .hero-avatar { position: static; transform: none; width: 72px; height: 72px; }
+  .hero-avatar:hover { transform: scale(1.05); }
+  .hero-title { font-size: 14px; }
+  .hero-contact { flex-direction: column; gap: 8px; font-size: 13px; }
+  .exp-header { flex-direction: column; }
+  .highlight-num { font-size: 36px; }
+  .boat-svg { width: 100px; height: 50px; }
+  .cert-gallery { grid-template-columns: repeat(2, 1fr); }
+  .hero-avatar { width: 100px; height: 100px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ========== Mobile Nav Overlay ========== */
+.nav-mobile-toggle { display: none; }
+.nav-mobile-overlay {
+  display: none; position: fixed; inset: 0; z-index: 999;
+  background: var(--bg-card); padding: 80px 24px 24px;
+}
+.nav-mobile-overlay.open { display: flex; flex-direction: column; gap: 8px; }
+.nav-mobile-overlay a {
+  padding: 12px 16px; font-size: 16px; color: var(--text-secondary);
+  border-radius: var(--radius-sm); transition: all var(--transition);
+}
+.nav-mobile-overlay a:hover { background: var(--bg-elevated); color: var(--text); }
+
+/* ========== Certificate Gallery ========== */
+.cert-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px; margin-top: 16px;
+}
+.cert-item {
+  border-radius: var(--radius-sm); overflow: hidden;
+  border: 1px solid var(--border); cursor: pointer;
+  transition: all var(--transition);
+  aspect-ratio: 3/4;
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+}
+.cert-item:hover {
+  transform: translateY(-4px); box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+}
+.cert-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 300ms ease;
+}
+.cert-item:hover img { transform: scale(1.08); }
+
+/* ========== Lightbox ========== */
+.lightbox {
+  position: fixed; inset: 0; z-index: 3000;
+  background: rgba(0,0,0,0.85);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity 300ms ease;
+  padding: 40px;
+}
+.lightbox.open { opacity: 1; pointer-events: auto; }
+.lightbox img {
+  max-width: 90%; max-height: 90vh;
+  object-fit: contain; border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.lightbox-close {
+  position: absolute; top: 20px; right: 20px;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,0.2); color: #fff;
+  font-size: 28px; display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all var(--transition); border: none;
+  line-height: 1;
+}
+.lightbox-close:hover { background: rgba(255,255,255,0.3); transform: rotate(90deg); }
+
+/* ========== Hobbies ========== */
+.hobbies-grid {
+  display: flex; justify-content: center; gap: 32px;
+  flex-wrap: wrap;
+}
+.hobby-item {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 10px; padding: 28px 36px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  transition: all var(--transition);
+  min-width: 130px;
+}
+.hobby-item:hover {
+  transform: translateY(-6px); box-shadow: var(--shadow-lg);
+  border-color: var(--primary-light);
+}
+.hobby-icon { font-size: 40px; line-height: 1; }
+.hobby-name { font-size: 15px; font-weight: 500; color: var(--text-secondary); }
+
+@media (max-width: 480px) {
+  .hobbies-grid { gap: 16px; }
+  .hobby-item { padding: 20px 24px; min-width: 100px; }
+  .hobby-icon { font-size: 32px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ========== Navigation ========== -->
+<nav class="nav" role="navigation" aria-label="主导航">
+  <div class="nav-inner">
+    <a href="#" class="nav-name" aria-label="回到顶部"><span>刘</span>锦弘</a>
+    <div class="nav-links" role="menubar">
+      <a href="#highlights" role="menuitem">亮点</a>
+      <a href="#experience" role="menuitem">经历</a>
+      <a href="#projects" role="menuitem">项目</a>
+      <a href="#skills" role="menuitem">技能</a>
+      <a href="#hobbies" role="menuitem">爱好</a>
+      <a href="#education" role="menuitem">教育</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-btn" id="themeToggle" aria-label="切换深色/浅色模式" title="切换主题">&#9790;</button>
+      <button class="nav-btn" id="printBtn" aria-label="打印简历" title="打印 PDF">&#128424;</button>
+      <button class="nav-btn nav-mobile-toggle" id="mobileMenuBtn" aria-label="打开菜单" title="菜单">&#9776;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== Mobile Nav Overlay ========== -->
+<div class="nav-mobile-overlay" id="mobileOverlay" role="dialog" aria-label="导航菜单">
+  <a href="#highlights" onclick="closeMobileNav()">亮点成果</a>
+  <a href="#experience" onclick="closeMobileNav()">学生干部</a>
+  <a href="#projects" onclick="closeMobileNav()">项目经历</a>
+  <a href="#skills" onclick="closeMobileNav()">专业技能</a>
+  <a href="#hobbies" onclick="closeMobileNav()">兴趣爱好</a>
+  <a href="#education" onclick="closeMobileNav()">教育背景</a>
+</div>
+
+<!-- ========== Hero ========== -->
+<header class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-name-row">
+      <h1 class="hero-name fade-in">刘锦弘</h1>
+      <img src="1.webp" alt="刘锦弘" class="hero-avatar fade-in" id="avatarImg" width="150" height="150" decoding="async" fetchpriority="high" onerror="this.style.display='none'">
+    </div>
+    <p class="hero-title fade-in-up">西华大学· 电气与电子信息学院· 电气工程及其自动化</p>
+    <div class="hero-desc fade-in-up" id="heroDesc"></div>
+    <div class="hero-actions fade-in-up">
+      <button class="hero-btn hero-btn-primary" id="contactBtn">&#128231; 联系我</button>
+      <a href="#projects" class="hero-btn hero-btn-secondary">&#128640; 查看项目</a>
+    </div>
+    <div class="hero-contact" id="heroContact"></div>
+  </div>
+</header>
+
+<!-- ========== Main Content ========== -->
+<main>
+
+  <!-- Highlights - Sea Theme -->
+  <section class="section" id="highlights">
+    <div class="container">
+      <h2 class="section-title" style="color:var(--text);">
+        <span class="section-title-icon">&#9889;</span> 亮点成果
+      </h2>
+      <div class="highlights-sea-wrap" id="highlightsSea">
+        <!-- Clouds (CSS ::before/::after) -->
+        <!-- Sun -->
+        <div class="sun-glint"></div>
+        <!-- Waves -->
+        <div class="wave-container">
+          <div class="wave wave-1"></div>
+          <div class="wave wave-2"></div>
+          <div class="wave wave-3"></div>
+        </div>
+        <!-- Boat -->
+        <div class="boat-container" id="boatContainer" style="left:8%;">
+          <svg class="boat-svg" viewBox="0 0 220 110" width="176" height="88" xmlns="http://www.w3.org/2000/svg">
+            <!-- Water wake -->
+            <path d="M5 92 Q25 86 50 92 Q75 86 100 92 Q125 86 150 92" stroke="rgba(255,255,255,0.20)" stroke-width="2" fill="none"/>
+            <path d="M10 97 Q30 92 55 97 Q80 92 105 97" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" fill="none"/>
+            <!-- Hull -->
+            <path d="M25 75 L190 75 L165 95 L50 95 Z" fill="#8B5E3C" stroke="#6B4226" stroke-width="1.5"/>
+            <path d="M25 75 L190 75 L175 82 L40 82 Z" fill="#A0724E"/>
+            <path d="M25 75 L190 75 L180 78 L35 78 Z" fill="#B8865E"/>
+            <!-- Hull plank lines -->
+            <line x1="35" y1="85" x2="170" y2="85" stroke="#7A4E30" stroke-width="0.5" opacity="0.5"/>
+            <line x1="30" y1="90" x2="165" y2="90" stroke="#7A4E30" stroke-width="0.5" opacity="0.5"/>
+            <!-- Cabin -->
+            <rect x="110" y="48" width="45" height="27" rx="3" fill="#D4A574" stroke="#8B5E3C" stroke-width="1.2"/>
+            <rect x="117" y="53" width="12" height="14" rx="1.5" fill="#87CEEB" opacity="0.5"/>
+            <rect x="136" y="53" width="12" height="14" rx="1.5" fill="#87CEEB" opacity="0.5"/>
+            <!-- Cabin roof -->
+            <rect x="107" y="44" width="51" height="6" rx="2" fill="#C4956A" stroke="#8B5E3C" stroke-width="0.8"/>
+            <!-- Mast -->
+            <rect x="82" y="6" width="4.5" height="69" fill="#5C4033" rx="2"/>
+            <!-- Main sail -->
+            <path d="M84 12 L84 70 L148 56 Z" fill="#f5f5f5" stroke="#ddd" stroke-width="0.5" opacity="0.95"/>
+            <!-- Main sail curve detail -->
+            <path d="M84 30 Q115 28 140 52" stroke="#e8e8e8" stroke-width="0.5" fill="none"/>
+            <!-- Jib sail -->
+            <path d="M84 18 L84 62 L22 50 Z" fill="#fff" stroke="#e8e8e8" stroke-width="0.5"/>
+            <!-- Jib sail curve -->
+            <path d="M84 38 Q55 35 28 48" stroke="#e0e0e0" stroke-width="0.5" fill="none"/>
+            <!-- Flag -->
+            <path d="M84 6 L84 18 L112 12 Z" fill="#E74C3C"/>
+            <!-- Flag small detail -->
+            <path d="M84 12 L105 12" stroke="#C0392B" stroke-width="0.5" opacity="0.5"/>
+            <!-- Person at helm -->
+            <circle cx="165" cy="58" r="7" fill="#5C4033" opacity="0.65"/>
+            <path d="M161 65 L169 65 L172 78 L158 78 Z" fill="#5C4033" opacity="0.65"/>
+            <!-- Person hat -->
+            <ellipse cx="165" cy="52" rx="8" ry="3" fill="#5C4033" opacity="0.5"/>
+            <!-- Flying birds -->
+            <path d="M175 28 Q181 22 187 28 Q193 22 199 28" stroke="#2c3e50" stroke-width="1.5" fill="none" opacity="0.3"/>
+            <path d="M190 18 Q195 13 200 18 Q205 13 210 18" stroke="#2c3e50" stroke-width="1.5" fill="none" opacity="0.2"/>
+            <path d="M170 35 Q174 30 178 35" stroke="#2c3e50" stroke-width="1.2" fill="none" opacity="0.2"/>
+            <!-- Sun reflection on water -->
+            <ellipse cx="110" cy="100" rx="40" ry="3" fill="rgba(255,255,255,0.06)"/>
+          </svg>
+        </div>
+        <!-- Glass card -->
+        <div class="highlight-glass">
+          <div class="highlight-num" id="highlightNum"></div>
+          <div class="highlight-label" id="highlightLabel"></div>
+          <div class="highlight-detail" id="highlightDetail"></div>
+        </div>
+        <div class="highlight-dots" id="highlightDots"></div>
+        <div class="highlight-hint">&#128161; 滚轮滑动切换 · 小船随波逐流</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-title-icon">&#128188;</span> 学生干部经历
+      </h2>
+      <div class="tabs" role="tablist" aria-label="经历分类" id="expTabs"></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-title-icon">&#128194;</span> 项目经历
+      </h2>
+      <div class="tabs" role="tablist" aria-label="项目分类" id="projectTabs"></div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-title-icon">&#128736;</span> 专业技能
+      </h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Hobbies -->
+  <section class="section" id="hobbies">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-title-icon">&#127912;</span> 兴趣爱好
+      </h2>
+      <div id="hobbiesContent"></div>
+    </div>
+  </section>
+
+  <!-- Education & Awards -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="section-title-icon">&#127891;</span> 教育背景
+      </h2>
+      <div id="educationContent"></div>
+      <h2 class="section-title" style="margin-top:32px;">
+        <span class="section-title-icon">&#127942;</span> 获奖与证书
+      </h2>
+      <div class="award-grid" id="awardGrid"></div>
+      <h2 class="section-title" style="margin-top:32px;">
+        <span class="section-title-icon">&#128203;</span> 证书展示
+      </h2>
+      <div class="cert-gallery" id="certGallery"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========== Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 刘锦弘 &nbsp;|&nbsp; 最后更新：2026 年 8 月</p>
+    <p style="margin-top:4px;">用 <a href="mailto:jesen_0614@qq.com">&#9993; 邮件联系</a></p>
+  </div>
+</footer>
+
+<!-- ========== Back to Top ========== -->
+<button class="back-top" id="backTop" aria-label="返回顶部">&#8593;</button>
+
+<!-- ========== Lightbox ========== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="图片预览">
+  <button class="lightbox-close" id="lightboxClose" aria-label="关闭预览">&times;</button>
+  <img id="lightboxImg" src="" alt="证书预览">
+</div>
+
+<!-- ========== Toast ========== -->
+<div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+<!-- ========== Script ========== -->
+<script>
+// ========== Resume Data ==========
+const resume = {
+  name: '刘锦弘',
+  title: '电气工程及其自动化 · 本科大一在读',
+  target: '目标方向：电气工程 / 自动化 / 人工智能',
+  contact: {
+    phone: '18634623397',
+    email: { user: 'jesen_0614', domain: 'qq.com' },
+    location: '四川成都',
+    hometown: '山西忻州'
+  },
+  summary: '电气大一在读，C/C++/Python/Arduino 基础扎实，班级管理经验丰富，目标电气/自动化/AI。',
+  highlights: [
+    { num: '95%', raw: 95, suffix: '%', label: '同学满意度', detail: '班级沟通机制优化后满意度提升至 95%' },
+    { num: '20+', raw: 20, suffix: '+', label: '组织活动', detail: '主导策划运动会、迎新晚会等 20+ 场活动' },
+    { num: '25%', raw: 25, suffix: '%', label: '能耗降低', detail: '智能灯光项目实测照明能耗降低约 25%' },
+    { num: '前 3', raw: 3, prefix: '前 ', label: '班级考核', detail: '班级月度量化考核稳定年级前 3' }
+  ],
+  education: {
+    school: '西华大学',
+    college: '电气与电子信息学院',
+    major: '电气工程及其自动化',
+    degree: '本科',
+    period: '2025.09 - 2029.06（预计）',
+    courses: ['电路原理', '高等数学', '线性代数', 'C语言程序设计', '工程制图', '大学物理'],
+    gpa: null
+  },
+  skills: [
+    {
+      name: '编程与仿真',
+      icon: '&#128187;',
+      items: ['C/C++ 基础', 'Python 基础', 'MATLAB/Simulink 入门', 'Arduino 硬件开发', 'STM32 入门', 'Multisim 电路仿真', 'Proteus 电路仿真']
+    },
+    {
+      name: '工程工具',
+      icon: '&#128295;',
+      items: ['AutoCAD 电气制图', 'Microsoft Office 高级应用', 'WPS 高级应用', 'Photoshop 摄影后期', 'Lightroom 摄影后期', '剪映']
+    },
+    {
+      name: '语言能力',
+      icon: '&#128172;',
+      items: ['普通话（母语）', '英语 CET-4（待考）', '可阅读电气专业英文文献']
+    },
+    {
+      name: '综合素质',
+      icon: '&#127775;',
+      items: ['组织协调', '公众演讲', '技术文档撰写', '团队管理', '钢琴', '摄影', '跑步']
+    }
+  ],
+  experience: [
+    {
+      company: '忻州市外国语学校',
+      position: '班长',
+      period: '2024.09 - 2025.06',
+      type: '学生干部',
+      points: [
+        '统筹班级日常管理，建立值日、自习与纪律积分制度，班级月度量化考核稳定年级前 3，获校级"优秀班集体"2 次',
+        '主导策划运动会、迎新晚会、主题班会等 20+ 场活动，场均参与率超 95%，跨小组协调效率提升约 30%',
+        '搭建师生沟通反馈机制，每周汇总学习问题并跟进闭环，班级同学满意度提升至 95%',
+        '在高考冲刺阶段组织学习打卡与心理互助小组，班级重点本科上线率较模考提升约 5%'
+      ]
+    },
+    {
+      company: '忻州市外国语学校',
+      position: '学习委员',
+      period: '2022.09 - 2024.06',
+      type: '学生干部',
+      points: [
+        '负责全科作业收缴与学习资料整理，建立错题共享文档与通知模板，信息传达效率提升约 40%',
+        '组织课后数学/物理互助小组，制定周辅导计划并跟踪成员进度，小组成员平均分提升 10%',
+        '协助教师分析考试数据，定位班级薄弱知识点并推动针对性复习，班级平均分提升约 8%'
+      ]
+    }
+  ],
+  projects: [
+    {
+      name: '基于 Arduino 的智能灯光控制系统',
+      period: '2026.03 - 2026.06',
+      tech: ['Arduino', 'C语言', '光照传感器', '红外传感器', '继电器'],
+      description: '针对教学楼照明能耗高、人工管理不及时的问题，设计光照+红外人体感应自动开关方案。搭建 Arduino 主控、光照传感器、红外传感器与继电器模块电路，使用 C 语言编写控制逻辑，实现"人进灯亮、人走延时关断"。',
+      result: '独立完成硬件调试与项目报告，实测照明能耗降低约 25%，课程答辩获专业教师"优秀项目"评价',
+      type: '课程项目'
+    },
+    {
+      name: '电磁感应可视化教具开发',
+      period: '2024.03 - 2024.06',
+      tech: ['物理建模', '手工制作', '教学演示'],
+      description: '针对高中物理电磁感应抽象难点，设计并制作手摇发电机演示模型，集成线圈、磁铁与 LED 负载。',
+      result: '项目获校科技节"一等奖"，并被物理教研组收录为日常教学辅助工具，同学随堂测试正确率提升约 20%',
+      type: '科创项目'
+    }
+  ],
+  awards: [
+    '校级"优秀学生干部"，2024-2025 学年',
+    '校级"三好学生"，2023-2024 学年',
+    '校科技节"电磁感应教具"一等奖，2024',
+    '全国中学生数学/物理竞赛（待补）',
+    '普通话水平测试等级证书（待补）',
+    '钢琴业余考级（待补）',
+    '英语 CET-4（待补）'
+  ],
+  certificates: [
+    '2.webp', '3.webp', '4.webp', '5.webp', '6.webp'
+  ]
+};
+
+// ========== Render Functions ==========
+function renderHero() {
+  const desc = document.getElementById('heroDesc');
+  // Split summary into individual badge items
+  const items = resume.summary.replace(/[。，、]/g, ' ').split(/\s+/).filter(Boolean);
+  desc.innerHTML = items.map(s => `<span class="hero-desc-badge">${s}</span>`).join('');
+
+  const contact = document.getElementById('heroContact');
+  const email = resume.contact.email;
+  contact.innerHTML = `
+    <span class="hero-contact-item">&#128222; ${resume.contact.phone}</span>
+    <span class="hero-contact-item">&#9993; <span id="emailDisplay">${email.user}@${email.domain}</span></span>
+    <span class="hero-contact-item">&#128205; ${resume.contact.location}</span>
+    <span class="hero-contact-item">&#127968; ${resume.contact.hometown}</span>
+  `;
+}
+
+// ========== Highlights - Sea Carousel (Mouse Wheel) ==========
+let highlightIndex = 0;
+let wheelBusy = false;
+const BOAT_POSITIONS = [8, 32, 55, 78];
+
+function renderHighlights() {
+  const dots = document.getElementById('highlightDots');
+  dots.innerHTML = resume.highlights.map((h, i) => `
+    <div class="highlight-dot ${i === 0 ? 'active' : ''}"
+         data-index="${i}"
+         onclick="switchHighlight(${i})">
+    </div>
+  `).join('');
+  showHighlight(0);
+
+  const sea = document.getElementById('highlightsSea');
+  sea.addEventListener('wheel', handleHighlightWheel, { passive: false });
+}
+
+function handleHighlightWheel(e) {
+  e.preventDefault();
+  if (wheelBusy) return;
+  wheelBusy = true;
+  requestAnimationFrame(() => { wheelBusy = false; });
+
+  if (e.deltaY > 0) {
+    const next = (highlightIndex + 1) % resume.highlights.length;
+    switchHighlight(next);
+  } else {
+    const prev = (highlightIndex - 1 + resume.highlights.length) % resume.highlights.length;
+    switchHighlight(prev);
+  }
+}
+
+function showHighlight(idx) {
+  highlightIndex = idx;
+  const h = resume.highlights[idx];
+  document.getElementById('highlightNum').textContent = h.num;
+  document.getElementById('highlightLabel').textContent = h.label;
+  document.getElementById('highlightDetail').textContent = h.detail;
+  document.querySelectorAll('.highlight-dot').forEach((dot, i) => {
+    dot.classList.toggle('active', i === idx);
+  });
+  // Boat slides smoothly via CSS transition
+  const boat = document.getElementById('boatContainer');
+  boat.style.left = BOAT_POSITIONS[idx] + '%';
+}
+
+function switchHighlight(idx) {
+  if (idx === highlightIndex) return;
+  showHighlight(idx);
+}
+
+function renderExperience() {
+  const container = document.getElementById('expTabs');
+  const types = [...new Set(resume.experience.map(e => e.type))];
+  const tabList = document.createElement('div');
+  tabList.className = 'tab-list';
+  tabList.setAttribute('role', 'tablist');
+
+  types.forEach((type, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'tab-btn';
+    btn.setAttribute('role', 'tab');
+    btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+    btn.setAttribute('aria-controls', `exp-panel-${idx}`);
+    btn.setAttribute('id', `exp-tab-${idx}`);
+    btn.setAttribute('tabindex', idx === 0 ? '0' : '-1');
+    btn.textContent = type;
+    btn.addEventListener('click', () => switchTab('exp', idx));
+    btn.addEventListener('keydown', (e) => handleTabKeydown('exp', e, types.length));
+    tabList.appendChild(btn);
+  });
+  container.appendChild(tabList);
+
+  types.forEach((type, idx) => {
+    const panel = document.createElement('div');
+    panel.className = 'tab-panel';
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', `exp-tab-${idx}`);
+    panel.setAttribute('aria-hidden', idx === 0 ? 'false' : 'true');
+    panel.id = `exp-panel-${idx}`;
+
+    const items = resume.experience.filter(e => e.type === type);
+    panel.innerHTML = items.map(exp => `
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">${exp.company}</div>
+            <div class="exp-role">${exp.position}</div>
+          </div>
+          <div class="exp-meta">${exp.period}</div>
+        </div>
+        <ul class="exp-list">
+          ${exp.points.map(p => `<li>${p}</li>`).join('')}
+        </ul>
+      </div>
+    `).join('');
+    container.appendChild(panel);
+  });
+}
+
+function renderProjects() {
+  const container = document.getElementById('projectTabs');
+  const types = [...new Set(resume.projects.map(p => p.type))];
+  const tabList = document.createElement('div');
+  tabList.className = 'tab-list';
+  tabList.setAttribute('role', 'tablist');
+
+  types.forEach((type, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'tab-btn';
+    btn.setAttribute('role', 'tab');
+    btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+    btn.setAttribute('aria-controls', `proj-panel-${idx}`);
+    btn.setAttribute('id', `proj-tab-${idx}`);
+    btn.setAttribute('tabindex', idx === 0 ? '0' : '-1');
+    btn.textContent = type;
+    btn.addEventListener('click', () => switchTab('proj', idx));
+    btn.addEventListener('keydown', (e) => handleTabKeydown('proj', e, types.length));
+    tabList.appendChild(btn);
+  });
+  container.appendChild(tabList);
+
+  types.forEach((type, idx) => {
+    const panel = document.createElement('div');
+    panel.className = 'tab-panel';
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', `proj-tab-${idx}`);
+    panel.setAttribute('aria-hidden', idx === 0 ? 'false' : 'true');
+    panel.id = `proj-panel-${idx}`;
+
+    const items = resume.projects.filter(p => p.type === type);
+    panel.innerHTML = `<div class="project-grid">${items.map(proj => `
+      <div class="project-card">
+        <div class="project-name">${proj.name}</div>
+        <div class="exp-meta" style="margin-bottom:8px;">${proj.period}</div>
+        <div class="project-tags">
+          ${proj.tech.map(t => `<span class="project-tag">${t}</span>`).join('')}
+        </div>
+        <div class="project-desc">${proj.description}</div>
+        <div class="project-result">&#128200; ${proj.result}</div>
+      </div>
+    `).join('')}</div>`;
+    container.appendChild(panel);
+  });
+}
+
+function renderSkills() {
+  const grid = document.getElementById('skillsGrid');
+  grid.innerHTML = resume.skills.map(g => `
+    <div class="skill-group">
+      <div class="skill-group-title">${g.icon} ${g.name}</div>
+      <div class="skill-items">
+        ${g.items.map(s => `<span class="skill-badge">${s}</span>`).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderEducation() {
+  const container = document.getElementById('educationContent');
+  const edu = resume.education;
+  const courses = edu.courses ? edu.courses.join('、') : '';
+  const gpaHtml = edu.gpa ? `<span>GPA：${edu.gpa}</span>` : '';
+
+  container.innerHTML = `
+    <div class="edu-card">
+      <div class="edu-header">
+        <div>
+          <div class="edu-school">${edu.school}</div>
+          <div class="edu-major">${edu.college} · ${edu.major}</div>
+        </div>
+        <div class="edu-time">${edu.degree} · ${edu.period}</div>
+      </div>
+      <div class="edu-detail">
+        <span>核心课程：${courses}</span>
+        ${gpaHtml}
+      </div>
+    </div>
+  `;
+}
+
+function renderAwards() {
+  const grid = document.getElementById('awardGrid');
+  grid.innerHTML = resume.awards.map(a => `
+    <div class="award-item">
+      <span class="award-icon">&#127775;</span>
+      <span>${a}</span>
+    </div>
+  `).join('');
+}
+
+function renderCertificates() {
+  const gallery = document.getElementById('certGallery');
+  gallery.innerHTML = resume.certificates.map(src => `
+    <div class="cert-item" onclick="openLightbox('${src}')" role="button" tabindex="0" aria-label="查看证书" onkeydown="if(event.key==='Enter'||event.key===' ')openLightbox('${src}')">
+      <img src="${src}" alt="证书" loading="lazy" decoding="async" width="180" height="240">
+    </div>
+  `).join('');
+}
+
+function renderHobbies() {
+  const container = document.getElementById('hobbiesContent');
+  container.innerHTML = `
+    <div class="hobbies-grid">
+      <div class="hobby-item">
+        <span class="hobby-icon">&#127939;</span>
+        <span class="hobby-name">跑步</span>
+      </div>
+      <div class="hobby-item">
+        <span class="hobby-icon">&#127929;</span>
+        <span class="hobby-name">钢琴</span>
+      </div>
+      <div class="hobby-item">
+        <span class="hobby-icon">&#128247;</span>
+        <span class="hobby-name">摄影</span>
+      </div>
+      <div class="hobby-item">
+        <span class="hobby-icon">&#128200;</span>
+        <span class="hobby-name">数学</span>
+      </div>
+      <div class="hobby-item">
+        <span class="hobby-icon">&#128692;</span>
+        <span class="hobby-name">骑行</span>
+      </div>
+    </div>
+  `;
+}
+
+// ========== Lightbox ==========
+function openLightbox(src) {
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lightboxImg');
+  img.src = src;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  const lb = document.getElementById('lightbox');
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+document.getElementById('lightbox').addEventListener('click', function(e) {
+  if (e.target === this) closeLightbox();
+});
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeLightbox();
+});
+
+// ========== Tab System ==========
+function switchTab(prefix, idx) {
+  const tabs = document.querySelectorAll(`[id^="${prefix}-tab-"]`);
+  const panels = document.querySelectorAll(`[id^="${prefix}-panel-"]`);
+
+  tabs.forEach((tab, i) => {
+    tab.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+    tab.setAttribute('tabindex', i === idx ? '0' : '-1');
+  });
+  panels.forEach((panel, i) => {
+    panel.setAttribute('aria-hidden', i === idx ? 'false' : 'true');
+  });
+}
+
+function handleTabKeydown(prefix, e, count) {
+  let idx = parseInt(e.target.id.split('-').pop());
+  let newIdx = idx;
+
+  if (e.key === 'ArrowRight') {
+    newIdx = (idx + 1) % count;
+    e.preventDefault();
+  } else if (e.key === 'ArrowLeft') {
+    newIdx = (idx - 1 + count) % count;
+    e.preventDefault();
+  } else if (e.key === 'Home') {
+    newIdx = 0;
+    e.preventDefault();
+  } else if (e.key === 'End') {
+    newIdx = count - 1;
+    e.preventDefault();
+  }
+
+  if (newIdx !== idx) {
+    switchTab(prefix, newIdx);
+    document.getElementById(`${prefix}-tab-${newIdx}`).focus();
+  }
+}
+
+// ========== Theme Toggle ==========
+const themeToggle = document.getElementById('themeToggle');
+let darkMode = localStorage.getItem('theme') === 'dark' ||
+  (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+
+function applyTheme(dark) {
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
+  themeToggle.innerHTML = dark ? '&#9728;' : '&#9790;';
+}
+
+applyTheme(darkMode);
+themeToggle.addEventListener('click', () => { darkMode = !darkMode; applyTheme(darkMode); });
+
+// ========== Print ==========
+document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+// ========== Back to Top ==========
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('visible', window.scrollY > 400);
+});
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ========== Email Copy ==========
+document.getElementById('contactBtn').addEventListener('click', () => {
+  const email = resume.contact.email;
+  copyToClipboard(`${email.user}@${email.domain}`);
+});
+
+function copyToClipboard(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => showToast('邮箱已复制到剪贴板'));
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast('邮箱已复制到剪贴板');
+  }
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+// ========== Mobile Nav ==========
+const mobileBtn = document.getElementById('mobileMenuBtn');
+const mobileOverlay = document.getElementById('mobileOverlay');
+let mobileOpen = false;
+
+mobileBtn.addEventListener('click', () => {
+  mobileOpen = !mobileOpen;
+  mobileOverlay.classList.toggle('open', mobileOpen);
+  mobileBtn.innerHTML = mobileOpen ? '&#10005;' : '&#9776;';
+  mobileBtn.setAttribute('aria-label', mobileOpen ? '关闭菜单' : '打开菜单');
+});
+
+function closeMobileNav() {
+  mobileOpen = false;
+  mobileOverlay.classList.remove('open');
+  mobileBtn.innerHTML = '&#9776;';
+  mobileBtn.setAttribute('aria-label', '打开菜单');
+}
+
+// Close mobile nav on resize
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768 && mobileOpen) closeMobileNav();
+});
+
+// ========== Smooth scroll for nav links ==========
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (id === '#') return;
+    e.preventDefault();
+    document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// ========== Init ==========
+document.addEventListener('DOMContentLoaded', () => {
+  renderHero();
+  renderHighlights();
+  renderExperience();
+  renderProjects();
+  renderSkills();
+  renderHobbies();
+  renderEducation();
+  renderAwards();
+  renderCertificates();
+});
+</script>
+</body>
+</html>
